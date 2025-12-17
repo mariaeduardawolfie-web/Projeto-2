@@ -1,0 +1,83 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-image: url("Nightwing panel.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    font-family: Georgia, serif;
+}
+
+.container-slide {
+    display: flex;
+    justify-content: space-between;
+    width: 55vw;
+    height: 60vh;
+    margin: 20vh 1vw 0 auto;
+    border-radius: 10px;
+    background-color: rgba(0,0,0,0.6); 
+    position: relative;
+    overflow: hidden;
+
+    
+    box-shadow:
+        0 0 10px #1d5a9c,   
+        0 0 20px #000000,   
+        0 0 30px #0e2d4e,  
+        0 0 40px #000000;   
+}
+
+
+.container-items {
+    position: absolute;
+    display: flex;
+    width: 55vw;
+    height: 60vh;
+    border-radius: 10px;
+    overflow: hidden;
+    z-index: 1;
+}
+
+
+.item {
+    width: 55vw;
+    height: 60vh;
+    transition: all 1s;
+}
+
+.item:first-child {
+    margin-left: -100%;
+}
+
+.item img, .item video {
+    width: 55vw;
+    height: 60vh;
+    border-radius: 10px;
+    object-fit: cover; 
+}
+
+
+.action-button {
+    font: bold 30px Georgia, serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 50px;
+    color: #00000000;
+    user-select: none;
+    z-index: 2; 
+}
+
+.action-button:hover {
+    color: white;
+    background-color: #00000055;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.5s;
+}
